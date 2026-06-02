@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="المهندس - الاشتراكات والعروض">
+    <title>المهندس - الاشتراكات</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .sub-tier {
+            text-align: center;
+            border: 2px solid;
+        }
+        .essential-tier { border-color: #f7b731; box-shadow: 0 0 15px rgba(247, 183, 49, 0.4); }
+        .extra-tier { border-color: #8c7ae6; box-shadow: 0 0 15px rgba(140, 122, 230, 0.4); }
+        .premium-tier { border-color: #e1b12c; box-shadow: 0 0 15px rgba(225, 177, 44, 0.4); }
+        
+        .tier-title {
+            font-size: 2.2rem;
+            margin: 20px 0 10px;
+            font-weight: 900;
+        }
+        .essential-tier .tier-title { color: #f7b731; }
+        .extra-tier .tier-title { color: #8c7ae6; }
+        .premium-tier .tier-title { color: #e1b12c; }
+
+        .tier-price {
+            font-size: 1.8rem;
+            color: #fff;
+            margin-bottom: 20px;
+        }
+
+        .tier-features {
+            list-style: none;
+            padding: 0 20px 30px;
+            text-align: right;
+            color: #ddd;
+            line-height: 2;
+            flex-grow: 1;
+        }
+        html[lang="en"] .tier-features {
+            text-align: left;
+        }
+
+        .tier-features li {
+            position: relative;
+            padding-right: 25px;
+            margin-bottom: 10px;
+        }
+        html[lang="en"] .tier-features li {
+            padding-right: 0;
+            padding-left: 25px;
+        }
+        
+        .tier-features li::before {
+            content: '✓';
+            position: absolute;
+            right: 0;
+            color: var(--secondary-color);
+            font-weight: bold;
+        }
+        html[lang="en"] .tier-features li::before {
+            right: auto;
+            left: 0;
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <a href="#" class="logo" data-ar="المهندس" data-en="ENGINEER" style="text-decoration: none;">المهندس</a>
+        <nav class="navbar" id="navbar">
+            <a href="Playstation.html" data-ar="بلايستيشن" data-en="Playstation">بلايستيشن</a>
+            <a href="offers.html" data-ar="عروض" data-en="Offers">عروض</a>
+            <a href="subscriptions.html" data-ar="اشتراك" data-en="Subscribe" style="color: var(--secondary-color);">اشتراك</a>
+            <a href="games.html" data-ar="الألعاب" data-en="Games">الألعاب</a>
+        </nav>
+        <div class="header-actions">
+            <button id="lang-btn" class="glow-on-hover" aria-label="Change Language">English</button>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div>
+
+    <section id="subscriptions" class="games-section page-fade-in">
+        <h2 class="section-title" data-ar="باقات بلس" data-en="Plus Plans">باقات بلس</h2>
+        <div class="games-grid three-col-grid" style="align-items: stretch;">
+            
+            <!-- Essential -->
+            <div class="game-card sub-tier essential-tier">
+                <h3 class="tier-title" data-ar="Plus Essential" data-en="Plus Essential">Plus Essential</h3>
+                <div class="tier-price" data-ar="9.99 دولار / شهر" data-en="$9.99 / month">9.99 دولار / شهر</div>
+                <ul class="tier-features">
+                    <li data-ar="ألعاب مجانية شهرياً" data-en="Monthly free games">ألعاب مجانية شهرياً</li>
+                    <li data-ar="لعب جماعي عبر الإنترنت" data-en="Online multiplayer">لعب جماعي عبر الإنترنت</li>
+                    <li data-ar="تخزين سحابي" data-en="Cloud storage">تخزين سحابي</li>
+                    <li data-ar="خصومات حصرية" data-en="Exclusive discounts">خصومات حصرية</li>
+                </ul>
+                <div style="padding: 20px;">
+                    <button class="buy-btn" style="width: 100%; border-color:#f7b731; color:#fff;" data-ar="اشترك الآن" data-en="Subscribe Now">اشترك الآن</button>
+                </div>
+            </div>
+
+            <!-- Extra -->
+            <div class="game-card sub-tier extra-tier">
+                <h3 class="tier-title" data-ar="Plus Extra" data-en="Plus Extra">Plus Extra</h3>
+                <div class="tier-price" data-ar="14.99 دولار / شهر" data-en="$14.99 / month">14.99 دولار / شهر</div>
+                <ul class="tier-features">
+                    <li data-ar="جميع ميزات Essential" data-en="All Essential features">جميع ميزات Essential</li>
+                    <li data-ar="كتالوج ضخم من الألعاب" data-en="Huge game catalog">كتالوج ضخم من الألعاب</li>
+                    <li data-ar="ألعاب Ubisoft+ الكلاسيكية" data-en="Ubisoft+ Classics">ألعاب Ubisoft+ الكلاسيكية</li>
+                </ul>
+                <div style="padding: 20px;">
+                    <button class="buy-btn" style="width: 100%; border-color:#8c7ae6; color:#fff;" data-ar="اشترك الآن" data-en="Subscribe Now">اشترك الآن</button>
+                </div>
+            </div>
+
+            <!-- Premium -->
+            <div class="game-card sub-tier premium-tier">
+                <h3 class="tier-title" data-ar="Plus Premium" data-en="Plus Premium">Plus Premium</h3>
+                <div class="tier-price" data-ar="17.99 دولار / شهر" data-en="$17.99 / month">17.99 دولار / شهر</div>
+                <ul class="tier-features">
+                    <li data-ar="جميع ميزات Extra" data-en="All Extra features">جميع ميزات Extra</li>
+                    <li data-ar="تجربة الألعاب قبل الشراء" data-en="Game trials">تجربة الألعاب قبل الشراء</li>
+                    <li data-ar="كتالوج الألعاب الكلاسيكية" data-en="Classic games catalog">كتالوج الألعاب الكلاسيكية</li>
+                    <li data-ar="البث السحابي" data-en="Cloud streaming">البث السحابي</li>
+                </ul>
+                <div style="padding: 20px;">
+                    <button class="buy-btn" style="width: 100%; border-color:#e1b12c; color:#fff;" data-ar="اشترك الآن" data-en="Subscribe Now">اشترك الآن</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact Banner -->
+    <section class="contact-banner">
+        <h2 class="contact-banner-title" data-ar="📞 تواصل معنا" data-en="📞 Contact Us">📞 تواصل معنا</h2>
+        <p class="contact-banner-sub"
+            data-ar="للاستعلام عن أي لعبة · معرفة موقع المحل · الشراء بشكل شخصي"
+            data-en="Game inquiries · Find our store location · Purchase in person">
+            للاستعلام عن أي لعبة &nbsp;·&nbsp; معرفة موقع المحل &nbsp;·&nbsp; الشراء بشكل شخصي
+        </p>
+        <a href="tel:01035456625" class="contact-phone-box" id="phone-link-subs">
+            <span class="contact-phone-icon">📱</span>
+            <span class="contact-phone-number">01035456625</span>
+        </a>
+        <div class="contact-tags">
+            <span class="contact-tag" data-ar="🎮 استعلام عن الألعاب" data-en="🎮 Game Inquiries">🎮 استعلام عن الألعاب</span>
+            <span class="contact-tag" data-ar="📍 موقع المحل" data-en="📍 Store Location">📍 موقع المحل</span>
+            <span class="contact-tag" data-ar="🛍️ شراء شخصي" data-en="🛍️ In-Person Purchase">🛍️ شراء شخصي</span>
+        </div>
+    </section>
+
+    <footer>
+        <p data-ar="© 2026 المهندس. جميع الحقوق محفوظة." data-en="© 2026 The Engineer. All rights reserved.">© 2026 المهندس. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

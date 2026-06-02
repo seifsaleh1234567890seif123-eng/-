@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="المهندس - العروض">
+    <title>المهندس - العروض</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+    <style>
+        .old-price {
+            text-decoration: line-through;
+            color: #ff3b3b;
+            font-size: 1rem;
+            margin-left: 10px;
+        }
+        html[lang="en"] .old-price {
+            margin-left: 0;
+            margin-right: 10px;
+        }
+        .offer-tag {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: #ff0055;
+            color: #fff;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            z-index: 2;
+            transform: rotate(-10deg);
+        }
+        html[lang="en"] .offer-tag {
+            left: auto;
+            right: 20px;
+            transform: rotate(10deg);
+        }
+    </style>
+</head>
+<body>
+    <header id="header">
+        <a href="#" class="logo" data-ar="المهندس" data-en="ENGINEER" style="text-decoration: none;">المهندس</a>
+        <nav class="navbar" id="navbar">
+            <a href="Playstation.html" data-ar="بلايستيشن" data-en="Playstation">بلايستيشن</a>
+            <a href="offers.html" data-ar="عروض" data-en="Offers" style="color: var(--secondary-color);">عروض</a>
+            <a href="subscriptions.html" data-ar="اشتراك" data-en="Subscribe">اشتراك</a>
+            <a href="games.html" data-ar="الألعاب" data-en="Games">الألعاب</a>
+        </nav>
+        <div class="header-actions">
+            <button id="lang-btn" class="glow-on-hover" aria-label="Change Language">English</button>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <div style="height: 100px;"></div>
+
+    <section id="offers" class="games-section page-fade-in">
+        <h2 class="section-title" data-ar="عروض خاصة وتخفيضات" data-en="Special Offers & Discounts">عروض خاصة وتخفيضات</h2>
+        <div class="games-grid three-col-grid">
+            
+            <!-- Game 1 Spider-Man -->
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="Spider man marvel2.jpeg" alt="Spider-Man">
+                    <div class="offer-tag" data-ar="-52%" data-en="-52%">-52%</div>
+                </div>
+                <div class="game-info">
+                    <h3 data-ar="سبايدرمان مارفل" data-en="Marvel's Spider-Man">سبايدرمان مارفل</h3>
+                    <p data-ar="عش تجربة الرجل العنكبوت في شوارع نيويورك." data-en="Experience Spider-Man in the streets of New York.">عش تجربة الرجل العنكبوت في شوارع نيويورك.</p>
+                    <button class="buy-btn">
+                        <span class="old-price" data-ar="63 دولار" data-en="$63">63 دولار</span>
+                        <span data-ar="30 دولار" data-en="$30">30 دولار</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Game 2 God of War -->
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="God of war.jpeg" alt="God of War">
+                    <div class="offer-tag" data-ar="-60%" data-en="-60%">-60%</div>
+                </div>
+                <div class="game-info">
+                    <h3 data-ar="إله الحرب" data-en="God of War">إله الحرب</h3>
+                    <p data-ar="مغامرة ملحمية في عوالم الأساطير الإسكندنافية." data-en="An epic adventure in the realms of Norse mythology.">مغامرة ملحمية في عوالم الأساطير الإسكندنافية.</p>
+                    <button class="buy-btn">
+                        <span class="old-price" data-ar="50 دولار" data-en="$50">50 دولار</span>
+                        <span data-ar="20 دولار" data-en="$20">20 دولار</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Game 3 Elden Ring -->
+            <div class="game-card">
+                <div class="game-image">
+                    <img src="Elden Ring.jpeg" alt="Elden Ring">
+                    <div class="offer-tag" data-ar="-33%" data-en="-33%">-33%</div>
+                </div>
+                <div class="game-info">
+                    <h3 data-ar="إلدن رينج" data-en="Elden Ring">إلدن رينج</h3>
+                    <p data-ar="اكتشف الأسرار في عالم مفتوح مليء بالخيال المظلم." data-en="Discover secrets in an open world full of dark fantasy.">اكتشف الأسرار في عالم مفتوح مليء بالخيال المظلم.</p>
+                    <button class="buy-btn">
+                        <span class="old-price" data-ar="60 دولار" data-en="$60">60 دولار</span>
+                        <span data-ar="40 دولار" data-en="$40">40 دولار</span>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Contact Banner -->
+    <section class="contact-banner">
+        <h2 class="contact-banner-title" data-ar="📞 تواصل معنا" data-en="📞 Contact Us">📞 تواصل معنا</h2>
+        <p class="contact-banner-sub"
+            data-ar="للاستعلام عن أي لعبة · معرفة موقع المحل · الشراء بشكل شخصي"
+            data-en="Game inquiries · Find our store location · Purchase in person">
+            للاستعلام عن أي لعبة &nbsp;·&nbsp; معرفة موقع المحل &nbsp;·&nbsp; الشراء بشكل شخصي
+        </p>
+        <a href="tel:01035456625" class="contact-phone-box" id="phone-link-offers">
+            <span class="contact-phone-icon">📱</span>
+            <span class="contact-phone-number">01035456625</span>
+        </a>
+        <div class="contact-tags">
+            <span class="contact-tag" data-ar="🎮 استعلام عن الألعاب" data-en="🎮 Game Inquiries">🎮 استعلام عن الألعاب</span>
+            <span class="contact-tag" data-ar="📍 موقع المحل" data-en="📍 Store Location">📍 موقع المحل</span>
+            <span class="contact-tag" data-ar="🛍️ شراء شخصي" data-en="🛍️ In-Person Purchase">🛍️ شراء شخصي</span>
+        </div>
+    </section>
+
+    <footer>
+        <p data-ar="© 2026 المهندس. جميع الحقوق محفوظة." data-en="© 2026 The Engineer. All rights reserved.">© 2026 المهندس. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
